@@ -1,0 +1,32 @@
+{
+  "id": "/curitiba-guessr/",
+  "name": "Curitiba Guessr",
+  "short_name": "CWB Guessr",
+  "lang": "pt-BR",
+  "start_url": "/curitiba-guessr/",
+  "scope": "/curitiba-guessr/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#08281f",
+  "background_color": "#08281f",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
